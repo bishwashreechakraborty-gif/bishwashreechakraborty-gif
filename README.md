@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,55:7C3AED,100:06B6D4&height=175&section=header&text=Bishwashree%20Chakraborty&fontSize=40&fontColor=F8FAFC&fontAlignY=38&desc=B.Tech%20CSE%20%E2%80%A2%20AI%2FML%20%26%20Deep%20Learning%20%E2%80%A2%20Computer%20Vision%20Developer&descSize=15&descAlignY=62&descColor=22D3EE" width="100%" alt="Bishwashree Chakraborty Banner" />
+<img src="./assets/banner.png" width="100%" alt="Bishwashree Chakraborty Banner" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=640&lines=Engineering+intelligent+AI+%26+Computer+Vision+systems.;Building+explainable+deep+learning+%26+full-stack+software.;Turning+research+ideas+into+reliable%2C+real-world+products." alt="Typing Tagline" />
