@@ -1,0 +1,45 @@
+name: Update GitHub Profile README
+
+on:
+  schedule:
+    # Runs daily at 02:00 UTC to discover new public repositories and sync Featured Projects
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-readme
+  cancel-in-progress: false
+
+jobs:
+  sync-profile:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Discover repositories and update Featured Projects
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_profile_readme.py --no-gh-cli --verbose
+
+      - name: Commit and push updates if changed
+        run: |
+          if git diff --quiet -- README.md data/projects.json; then
+            echo "No changes detected in README.md or data/projects.json. Skipping commit."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/projects.json
+          git commit -m "chore(profile): sync featured projects and repository inventory"
+          git push
