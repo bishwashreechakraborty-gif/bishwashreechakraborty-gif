@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "username": "bishwashreechakraborty-gif",
-  "last_synced_at": "2026-12-18T07:02:22Z",
+  "last_synced_at": "2026-12-18T07:42:04Z",
   "featured_repositories": [
     "PathPilot-AI",
     "MRI-Brain-Tumor-Detection",
@@ -19,6 +19,11 @@
       "homepage": null,
       "description": "Real-time invisible cloak effect using Python, OpenCV, HSV color detection, and AI-based person segmentation.",
       "summary": "Real-time invisible cloak effect using Python, OpenCV, HSV color detection, and AI-based person segmentation.",
+      "key_features": [
+        "Real-time webcam processing",
+        "Background capture",
+        "HSV-based cloak color detection"
+      ],
       "primary_language": "Python",
       "languages": {
         "Python": 124689
@@ -38,10 +43,10 @@
       ],
       "tech_stack": [
         "Python",
-        "OpenCV",
         "MediaPipe",
         "CustomTkinter",
-        "NumPy"
+        "NumPy",
+        "OpenCV"
       ],
       "is_fork": false,
       "is_archived": false,
@@ -72,7 +77,7 @@
       "metadata_signature": "5072e858c21dc9ad",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": true
     },
     "bank-management-application": {
@@ -82,6 +87,11 @@
       "homepage": null,
       "description": "A secure and functional banking system capable of performing deposits, withdrawals, and balance inquiries while maintaining persistent customer records.",
       "summary": "A secure and functional banking system capable of performing deposits, withdrawals, and balance inquiries while maintaining persistent customer records.",
+      "key_features": [
+        "Account Creation: Initialize new customer accounts with unique IDs",
+        "Persistent Storage: Uses binary file handling (.dat) to save data permanently",
+        "Transactions: Securely perform deposits and withdrawals with real-time balance updates"
+      ],
       "primary_language": "C++",
       "languages": {
         "C++": 5463
@@ -125,7 +135,7 @@
       "metadata_signature": "c21b0f1bf0d60669",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": false
     },
     "bishwashreechakraborty-gif": {
@@ -134,11 +144,16 @@
       "html_url": "https://github.com/bishwashreechakraborty-gif/bishwashreechakraborty-gif",
       "homepage": null,
       "description": "",
-      "summary": "bishwashreechakraborty-gif built with software engineering.",
-      "primary_language": null,
-      "languages": {},
+      "summary": "bishwashreechakraborty-gif built with Python.",
+      "key_features": [],
+      "primary_language": "Python",
+      "languages": {
+        "Python": 58536
+      },
       "topics": [],
-      "tech_stack": [],
+      "tech_stack": [
+        "Python"
+      ],
       "is_fork": false,
       "is_archived": false,
       "is_empty": true,
@@ -164,13 +179,13 @@
         "total_score": 0.0
       },
       "created_at": "2026-04-06T11:13:55Z",
-      "updated_at": "2026-08-29T17:40:26Z",
-      "pushed_at": "2026-08-29T17:40:23Z",
+      "updated_at": "2026-12-18T07:06:37Z",
+      "pushed_at": "2026-12-18T07:17:08Z",
       "default_branch": "main",
-      "metadata_signature": "8e704b017d94f534",
+      "metadata_signature": "18bd9fd0564087de",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": false
     },
     "devops-lab": {
@@ -179,7 +194,11 @@
       "html_url": "https://github.com/bishwashreechakraborty-gif/devops-lab",
       "homepage": null,
       "description": "",
-      "summary": "devops-lab built with Python, Docker, Flask.",
+      "summary": "devops-lab built with Python, JavaScript, Flask.",
+      "key_features": [
+        "Automated test suite verifying core application logic",
+        "Containerized deployment configuration with Dockerfile"
+      ],
       "primary_language": "Python",
       "languages": {
         "Python": 1315,
@@ -189,11 +208,11 @@
       "topics": [],
       "tech_stack": [
         "Python",
-        "Docker",
+        "JavaScript",
         "Flask",
         "Pytest",
-        "GitHub Actions",
-        "JavaScript"
+        "Docker",
+        "GitHub Actions"
       ],
       "is_fork": false,
       "is_archived": false,
@@ -224,7 +243,7 @@
       "metadata_signature": "8da821d7363d4dba",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": false
     },
     "Digit_recognition_from_scratch": {
@@ -234,6 +253,11 @@
       "homepage": null,
       "description": "Digit recognition using a neural network built with PyTorch on the MNIST dataset",
       "summary": "Digit recognition using a neural network built with PyTorch on the MNIST dataset.",
+      "key_features": [
+        "End-to-end documented notebook pipeline with reproducible steps",
+        "Saved trained model checkpoints for reproducible inference",
+        "Visual evaluation plots including training curves and confusion matrix"
+      ],
       "primary_language": "Jupyter Notebook",
       "languages": {
         "Jupyter Notebook": 329572
@@ -280,7 +304,7 @@
       "metadata_signature": "9202f492d9008ffc",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": true
     },
     "flask-demo-pipeline": {
@@ -290,6 +314,9 @@
       "homepage": null,
       "description": "A simple Python project used to demonstrate Jenkins CI/CD automation, GitHub integration, code quality checking, and automated testing using pytest.",
       "summary": "A simple Python project used to demonstrate Jenkins CI/CD automation, GitHub integration, code quality checking, and automated testing using pytest.",
+      "key_features": [
+        "Automated test suite verifying core application logic"
+      ],
       "primary_language": "Python",
       "languages": {
         "Python": 160
@@ -330,7 +357,7 @@
       "metadata_signature": "76143a7aebf6b323",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": false
     },
     "Food-Detection": {
@@ -339,7 +366,12 @@
       "html_url": "https://github.com/bishwashreechakraborty-gif/Food-Detection",
       "homepage": null,
       "description": "FoodScan: An AI-powered food recognistion and nutrition analysis system using computer vision and deep learning.",
-      "summary": "An AI-powered web application that analyzes a food photo or text input to provide nutritional information, detect potential allergens, and offer basic h...",
+      "summary": "An AI-powered web application that analyzes a food photo or text input to provide nutritional information, detect potential allergens, and offer basic health recommendations.",
+      "key_features": [
+        "Image Recognition: Classifies food items from uploaded images using a pre-trained model",
+        "Fuzzy Text Matching: Handles typos and variations in manual text entries",
+        "Nutritional Lookup: Fetches detailed macronutrients and ingredients"
+      ],
       "primary_language": "Python",
       "languages": {
         "Python": 62150,
@@ -349,9 +381,9 @@
       "topics": [],
       "tech_stack": [
         "Python",
-        "Docker",
         "FastAPI",
         "RapidFuzz",
+        "Docker",
         "HTML5"
       ],
       "is_fork": false,
@@ -383,7 +415,7 @@
       "metadata_signature": "5e8b995280acdc88",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": true
     },
     "github-readme-stats": {
@@ -393,6 +425,7 @@
       "homepage": "https://github-readme-stats.vercel.app",
       "description": ":zap: Dynamically generated stats for your github readmes",
       "summary": ":zap: Dynamically generated stats for your github readmes.",
+      "key_features": [],
       "primary_language": null,
       "languages": {
         "JavaScript": 429394,
@@ -433,7 +466,7 @@
       "metadata_signature": "1851acb319113974",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": false
     },
     "library-management-system-CPP": {
@@ -443,6 +476,11 @@
       "homepage": null,
       "description": "A functional application that enables book addition, issue and return process and serach by title or author for streamlined library operations",
       "summary": "A functional application that enables book addition, issue and return process and serach by title or author for streamlined library operations.",
+      "key_features": [
+        "Book Management: Add and store book details including Title, Author, and unique ID",
+        "Search Functionality: Quickly locate books by their title",
+        "Issue & Return System: Real-time tracking of book availability"
+      ],
       "primary_language": "C++",
       "languages": {
         "C++": 3052
@@ -489,7 +527,7 @@
       "metadata_signature": "371f8fdbc6bc3ea3",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": false
     },
     "MRI-Brain-Tumor-Detection": {
@@ -499,6 +537,11 @@
       "homepage": null,
       "description": "AI powered Brain Tumor Detection and Segmentation using Deep Learning.",
       "summary": "AI powered Brain Tumor Detection and Segmentation using Deep Learning.",
+      "key_features": [
+        "Classification Ensemble (Soft Voting): Determines whether an MRI slice contains any tumor",
+        "Segmentation Ensemble (Mask Averaging): Draws the exact boundaries of the tumor",
+        "Explainable AI (XAI): Provides clinical transparency"
+      ],
       "primary_language": "Jupyter Notebook",
       "languages": {
         "Jupyter Notebook": 1232860,
@@ -509,15 +552,15 @@
       "topics": [],
       "tech_stack": [
         "Jupyter",
-        "Python",
-        "FastAPI",
         "Flask",
         "PyTorch",
-        "OpenCV",
         "Albumentations",
-        "Hugging Face",
-        "Scikit-learn",
-        "NetworkX"
+        "Grad-CAM (XAI)",
+        "U-Net",
+        "ResNet / CNN",
+        "EfficientNet",
+        "DenseNet",
+        "Python"
       ],
       "is_fork": false,
       "is_archived": false,
@@ -548,7 +591,7 @@
       "metadata_signature": "5acf1d7970687a7a",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": true
     },
     "PathPilot-AI": {
@@ -558,6 +601,11 @@
       "homepage": "https://pathpilot-ai-app.onrender.com/",
       "description": "AI-powered personalized career guidance and learning platform using RAG, multi-agent orchestration and machine learning.",
       "summary": "AI-powered personalized career guidance and learning platform using RAG, multi-agent orchestration and machine learning.",
+      "key_features": [
+        "Authentication & Profiles: Registration, login, bcrypt password hashing, HS256 JWT tokens",
+        "AI Document Intelligence: Validates .pdf uploads (<= 15 MB, %PDF- magic bytes)",
+        "RAG Academic Assistant: Embeds student questions"
+      ],
       "primary_language": "Python",
       "languages": {
         "Python": 385164,
@@ -572,14 +620,14 @@
       "tech_stack": [
         "Python",
         "TypeScript",
-        "Docker",
         "FastAPI",
-        "Hugging Face",
-        "Scikit-learn",
         "LangGraph",
-        "Gemini API",
-        "LangChain",
-        "ChromaDB"
+        "React",
+        "PostgreSQL",
+        "ChromaDB",
+        "Scikit-learn",
+        "Hugging Face",
+        "Gemini API"
       ],
       "is_fork": false,
       "is_archived": false,
@@ -610,7 +658,7 @@
       "metadata_signature": "c1ed41ef922cfec5",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": true
     },
     "PhishGuard-AI": {
@@ -620,12 +668,15 @@
       "homepage": null,
       "description": "AI-Powered Phishing Website Detection and Threat Intelligence System.",
       "summary": "AI-Powered Phishing Website Detection and Threat Intelligence System.",
+      "key_features": [
+        "Automated test suite verifying core application logic"
+      ],
       "primary_language": "Python",
       "languages": {
-        "Python": 24039,
+        "Python": 57285,
         "HTML": 22728,
         "CSS": 10774,
-        "JavaScript": 7826
+        "JavaScript": 8395
       },
       "topics": [],
       "tech_stack": [
@@ -642,7 +693,7 @@
       "is_archived": false,
       "is_empty": false,
       "is_profile_repo": false,
-      "size_kb": 93,
+      "size_kb": 122,
       "stargazers_count": 0,
       "forks_count": 0,
       "source_file_count": 31,
@@ -670,10 +721,10 @@
       "updated_at": "2026-12-17T07:03:59Z",
       "pushed_at": "2026-12-18T06:26:54Z",
       "default_branch": "main",
-      "metadata_signature": "835df91ee8bcc2ab",
+      "metadata_signature": "866de18aacc19548",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": false
     },
     "portfolio-website": {
@@ -683,6 +734,11 @@
       "homepage": "https://portfolio-website-tau-ten-95.vercel.app",
       "description": "A responsive personal portfolio website showcasing my skills, projects, and contact details using HTML and CSS.",
       "summary": "A premium, cinematic personal portfolio website built with React, Vite, Tailwind CSS (v4), and Framer Motion.",
+      "key_features": [
+        "Cinematic Hero Section: Floating cutout profile image, pulsating badges, and glowing animations",
+        "Smooth Animations: Powered by framer-motion for scroll reveals and interactive hover states",
+        "Dynamic Wave Transitions: Seamless SVG wave borders separating sections"
+      ],
       "primary_language": "JavaScript",
       "languages": {
         "JavaScript": 47040,
@@ -703,12 +759,12 @@
         "web-design"
       ],
       "tech_stack": [
-        "Python",
+        "JavaScript",
         "React",
         "Vite",
         "Tailwind CSS",
         "Framer Motion",
-        "JavaScript",
+        "Python",
         "CSS3",
         "HTML5"
       ],
@@ -741,7 +797,7 @@
       "metadata_signature": "1a1982fc23cf3689",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": true
     },
     "python-learning-journey": {
@@ -751,6 +807,7 @@
       "homepage": null,
       "description": "Beginner to intermediate Python projects demonstrating core programming concepts, problem-solving, and practical applications.",
       "summary": "Beginner to intermediate Python projects demonstrating core programming concepts, problem-solving, and practical applications.",
+      "key_features": [],
       "primary_language": "Python",
       "languages": {
         "Python": 304126,
@@ -814,7 +871,7 @@
       "metadata_signature": "77487c211369ec54",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": false
     },
     "simple-calculator-js": {
@@ -824,6 +881,10 @@
       "homepage": null,
       "description": "A basic calculator built using HTML, CSS, and JavaScript",
       "summary": "A basic calculator built using HTML, CSS, and JavaScript.",
+      "key_features": [
+        "Addition, Subtraction, Multiplication, Division",
+        "User-friendly interface"
+      ],
       "primary_language": "JavaScript",
       "languages": {
         "JavaScript": 812,
@@ -875,7 +936,7 @@
       "metadata_signature": "ee5204bfc606fa0c",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": false
     },
     "snake_game-CPP": {
@@ -885,6 +946,11 @@
       "homepage": null,
       "description": "Classic Snake Game in C++ with smooth rendering and real-time controls.",
       "summary": "Classic Snake Game in C++ with smooth rendering and real-time controls.",
+      "key_features": [
+        "Real-time controls using keyboard (W, A, S, D)",
+        "Smooth gameplay (no flickering)",
+        "Dynamic snake tail growth"
+      ],
       "primary_language": "C++",
       "languages": {
         "C++": 3674
@@ -930,7 +996,7 @@
       "metadata_signature": "14933dc8244fd3ca",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": false
     },
     "student-form-validation": {
@@ -940,6 +1006,11 @@
       "homepage": null,
       "description": "Responsive student form with real-time validation using HTML, CSS, and JavaScript.",
       "summary": "Responsive student form with real-time validation using HTML, CSS, and JavaScript.",
+      "key_features": [
+        "Input validation",
+        "Password length check",
+        "Success message"
+      ],
       "primary_language": "JavaScript",
       "languages": {
         "JavaScript": 948,
@@ -992,7 +1063,7 @@
       "metadata_signature": "891f99060391e0dd",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": false
     },
     "Student-Management-System-CPP": {
@@ -1002,6 +1073,11 @@
       "homepage": null,
       "description": "A C++ console-based Student Management System using file handling to perform CRUD operations efficiently",
       "summary": "A C++ console-based Student Management System using file handling to perform CRUD operations efficiently.",
+      "key_features": [
+        "Display Students",
+        "Search Student",
+        "Update Student"
+      ],
       "primary_language": "C++",
       "languages": {
         "C++": 3838
@@ -1048,7 +1124,7 @@
       "metadata_signature": "c150cece809a5c59",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": false
     },
     "student-registration-form": {
@@ -1058,6 +1134,11 @@
       "homepage": null,
       "description": "Student registration form using HTML & CSS",
       "summary": "Student registration form using HTML & CSS.",
+      "key_features": [
+        "Two-column responsive layout using CSS Grid",
+        "Input validation using HTML5",
+        "Radio buttons and checkboxes"
+      ],
       "primary_language": "HTML",
       "languages": {
         "HTML": 2789
@@ -1104,7 +1185,7 @@
       "metadata_signature": "b524912fc345f0bd",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": false
     },
     "StudentAdmissionPortal-JAVA": {
@@ -1114,6 +1195,11 @@
       "homepage": null,
       "description": "Java Swing GUI application for student admission management",
       "summary": "Java Swing GUI application for student admission management.",
+      "key_features": [
+        "Register Student: Form with full validation — name, email, phone, course, age, gender, 12th %",
+        "View All Students: Colour-coded table with status highlighting (green / orange / red)",
+        "Search: Find students by ID or by name (partial match supported)"
+      ],
       "primary_language": "Java",
       "languages": {
         "Java": 54368
@@ -1159,7 +1245,7 @@
       "metadata_signature": "17d189f4d24d4c95",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": true
     },
     "tic-tac-toe-CPP": {
@@ -1168,7 +1254,12 @@
       "html_url": "https://github.com/bishwashreechakraborty-gif/tic-tac-toe-CPP",
       "homepage": null,
       "description": "A professional-grade C++ console-based Tic Tac Toe game featuring dynamic UI rendering, input validation, and modular game logic designed for high readability.",
-      "summary": "A professional-grade C++ console-based Tic Tac Toe game featuring dynamic UI rendering, input validation, and modular game logic designed for high reada...",
+      "summary": "A professional-grade C++ console-based Tic Tac Toe game featuring dynamic UI rendering, input validation, and modular game logic designed for high readability.",
+      "key_features": [
+        "Interactive Gameplay: Two-player mode with input validation",
+        "Dynamic Board: The console refreshes after every move for a clean, \"app-like\" experience",
+        "Win/Tie Detection: Comprehensive logic to detect rows, columns, diagonals, and draw scenarios"
+      ],
       "primary_language": "C++",
       "languages": {
         "C++": 2857
@@ -1215,7 +1306,7 @@
       "metadata_signature": "ae22408537ed617c",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": false
     },
     "todo-list-app": {
@@ -1225,6 +1316,10 @@
       "homepage": null,
       "description": "Simple To-Do List using JS",
       "summary": "Simple To-Do List using JS.",
+      "key_features": [
+        "Delete tasks",
+        "Mark tasks as completed"
+      ],
       "primary_language": "JavaScript",
       "languages": {
         "JavaScript": 631,
@@ -1275,7 +1370,7 @@
       "metadata_signature": "fe454382b43098af",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:01:11Z",
+      "last_seen_at": "2026-12-18T07:40:55Z",
       "featured": false
     }
   }

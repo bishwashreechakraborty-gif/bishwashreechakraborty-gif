@@ -177,6 +177,8 @@ def test_scoring_ranking_and_exclusions(tmp_path: Path):
     assert "## Footer Preserved\n\nFooter content that must never change." in readme_out
     assert "https://example-demo.vercel.app" in readme_out
     assert "Live Demo ↗" in readme_out
+    assert 'colspan="2"' in readme_out
+    assert '<td width="50%" valign="top"></td>' not in readme_out
 
 
 def test_negated_tech_not_extracted():
@@ -190,6 +192,32 @@ def test_negated_tech_not_extracted():
     )
     assert "PyTorch" in tech
     assert "TensorFlow" not in tech
+
+
+def test_extract_key_features_from_bullets_tables_and_artifacts():
+    bullet_readme = """
+## Features
+- **Image Recognition**: Classifies food items from uploaded images
+- **Fuzzy Text Matching**: Handles typos and variations in manual entries
+- **Allergen Detection**: Identifies common allergens based on ingredients
+"""
+    feats = updater.extract_key_features(bullet_readme, ["app.py"])
+    assert len(feats) == 3
+    assert any("Image Recognition" in f for f in feats)
+
+    table_readme = """
+## Implemented Features
+| Feature | Description |
+| :--- | :--- |
+| **Register Student** | Form with full validation for student data |
+| **Search** | Find students by ID or partial name match |
+"""
+    tfeats = updater.extract_key_features(table_readme, ["Main.java"])
+    assert len(tfeats) == 2
+    assert any("Register Student" in f for f in tfeats)
+
+    fallback_feats = updater.extract_key_features("# Notebook", ["digit.ipynb", "best_digit_model.pth"])
+    assert len(fallback_feats) == 2
 
 
 def test_duplicate_prevention_and_max_cap():

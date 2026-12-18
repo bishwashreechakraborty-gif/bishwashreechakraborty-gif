@@ -132,7 +132,7 @@ TECH_DISPLAY_MAP = {
     "fpdf2": "FPDF2",
 }
 
-SECONDARY_TECH_LABELS = {"HTML5", "CSS3", "JavaScript", "Mako"}
+SECONDARY_TECH_LABELS = {"HTML5", "CSS3", "Mako"}
 
 GENERIC_EXERCISE_PATTERNS = (
     "calculator",
@@ -378,15 +378,31 @@ def extract_tech_stack(
             seen.add(key)
             found.append(label)
 
-    # 1. Verified GitHub languages (primary languages first, secondary markup later)
+    # 1. Verified GitHub languages (primary languages first; ignore helper scripts if small share)
     sorted_langs = sorted(languages.items(), key=lambda kv: kv[1], reverse=True)
-    for lang, _bytes in sorted_langs:
+    total_lang_bytes = sum(languages.values()) or 1
+    for lang, byte_count in sorted_langs:
         mapped = TECH_DISPLAY_MAP.get(lang.lower())
         if mapped and mapped not in SECONDARY_TECH_LABELS:
-            add_tech(mapped)
+            # Skip minor helper language (e.g., helper Python scripts in a JS portfolio) until after core frameworks
+            if byte_count / total_lang_bytes >= 0.25 or len(sorted_langs) == 1:
+                add_tech(mapped)
 
-    # 2. Manifests (requirements.txt, pyproject.toml, package.json, Dockerfile)
-    manifest_blob = "\n".join(manifests.values()).lower()
+    # 2. Manifests (detect frozen pip exports >= 25 pinned lines so unused freeze deps aren't overstated)
+    curated_manifests: list[str] = []
+    frozen_manifests: list[str] = []
+    for path, content in manifests.items():
+        if Path(path).name.lower() == "requirements.txt":
+            pinned = sum(1 for ln in content.splitlines() if "==" in ln and not ln.strip().startswith("#"))
+            if pinned >= 25:
+                frozen_manifests.append(content.lower())
+                continue
+        curated_manifests.append(content.lower())
+
+    manifest_blob = "\n".join(curated_manifests)
+    frozen_blob = "\n".join(frozen_manifests)
+    readme_desc_lower = f"{description}\n{readme}\n{' '.join(topics)}".lower()
+
     manifest_probes = [
         ("fastapi", "FastAPI"),
         ("flask", "Flask"),
@@ -394,21 +410,21 @@ def extract_tech_stack(
         ("tensorflow", "TensorFlow"),
         ("opencv", "OpenCV"),
         ("mediapipe", "MediaPipe"),
+        ("langgraph", "LangGraph"),
+        ("react", "React"),
+        ("psycopg", "PostgreSQL"),
+        ("chromadb", "ChromaDB"),
+        ("scikit-learn", "Scikit-learn"),
         ("albumentations", "Albumentations"),
         ("transformers", "Hugging Face"),
-        ("scikit-learn", "Scikit-learn"),
-        ("langgraph", "LangGraph"),
         ("langchain-google-genai", "Gemini API"),
         ("langchain", "LangChain"),
-        ("chromadb", "ChromaDB"),
         ("sentence-transformers", "Sentence-Transformers"),
         ("networkx", "NetworkX"),
         ("sqlalchemy", "SQLAlchemy"),
         ("alembic", "Alembic"),
-        ("psycopg", "PostgreSQL"),
         ("rapidfuzz", "RapidFuzz"),
         ("customtkinter", "CustomTkinter"),
-        ("react", "React"),
         ("vite", "Vite"),
         ("tailwindcss", "Tailwind CSS"),
         ("framer-motion", "Framer Motion"),
@@ -418,10 +434,17 @@ def extract_tech_stack(
         ("vitest", "Vitest"),
     ]
     for needle, label in manifest_probes:
-        if re.search(rf"(?<![a-z0-9_]){re.escape(needle)}(?![a-z0-9_])", manifest_blob):
+        pattern = rf"(?<![a-z0-9_-]){re.escape(needle)}(?![a-z0-9_-])"
+        in_curated = bool(re.search(pattern, manifest_blob))
+        in_frozen_and_readme = bool(
+            frozen_blob
+            and re.search(pattern, frozen_blob)
+            and re.search(rf"(?<![a-z0-9_-]){re.escape(label.lower().split()[0])}(?![a-z0-9_-])", readme_desc_lower)
+        )
+        if in_curated or in_frozen_and_readme:
             add_tech(label)
 
-    # 3. Structural & README/Description evidence (strict word boundaries)
+    # 3. Structural & README/Description evidence (strict word/hyphen boundaries + negation guard)
     blobs_lower = [b.lower() for b in blobs]
     if any("dockerfile" in b for b in blobs_lower):
         add_tech("Docker")
@@ -432,7 +455,6 @@ def extract_tech_stack(
     if any("swing" in t.lower() for t in topics) or ("swing" in (readme + " " + description).lower() and "Java" in found):
         add_tech("Java Swing")
 
-    readme_desc_lower = f"{description}\n{readme}\n{' '.join(topics)}".lower()
     for needle, label in (
         ("pytorch", "PyTorch"),
         ("tensorflow", "TensorFlow"),
@@ -449,17 +471,17 @@ def extract_tech_stack(
         ("sqlite", "SQLite"),
         ("mnist", "MNIST"),
     ):
-        match = re.search(rf"(?<![a-z0-9_]){re.escape(needle)}(?![a-z0-9_])", readme_desc_lower)
+        match = re.search(rf"(?<![a-z0-9_-]){re.escape(needle)}(?![a-z0-9_-])", readme_desc_lower)
         if match:
             prefix = readme_desc_lower[max(0, match.start() - 20) : match.start()]
             if re.search(r"\b(?:no|not|without|instead of)\s+$", prefix):
                 continue
             add_tech(label)
 
-    # 4. Append secondary languages if room remains
+    # 4. Append remaining languages (including secondary markup/scripting)
     for lang, _bytes in sorted_langs:
         mapped = TECH_DISPLAY_MAP.get(lang.lower())
-        if mapped and mapped in SECONDARY_TECH_LABELS:
+        if mapped:
             add_tech(mapped)
 
     return found[:10]
@@ -748,6 +770,7 @@ def classify_and_score_repo(
         }
 
     summary = build_concise_summary(name, description, readme, tech_stack)
+    key_features = extract_key_features(readme=readme, clean_blobs=clean_blobs)
 
     return {
         "name": name,
@@ -756,6 +779,7 @@ def classify_and_score_repo(
         "homepage": homepage,
         "description": description,
         "summary": summary,
+        "key_features": key_features,
         "primary_language": repo.get("language"),
         "languages": languages,
         "topics": topics,
@@ -809,12 +833,130 @@ def build_concise_summary(name: str, description: str, readme: str, tech_stack: 
     chosen = readme_intro if use_readme else (description or readme_intro)
     if chosen:
         cleaned = re.sub(r"\s+", " ", chosen).strip()
-        if len(cleaned) <= 155:
+        if len(cleaned) <= 185:
             return cleaned if cleaned.endswith(".") else f"{cleaned}."
-        return cleaned[:152].rstrip(" ,;:") + "..."
+        cut = cleaned[:182].rsplit(" ", 1)[0].rstrip(" ,;:")
+        return f"{cut}..."
 
     stack_hint = ", ".join(tech_stack[:3]) if tech_stack else "software engineering"
     return f"{name} built with {stack_hint}."
+
+
+def _clean_feature_text(raw: str) -> str:
+    """Strip markdown formatting and trim cleanly at phrase boundaries without mid-sentence truncation."""
+    text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", raw)
+    text = re.sub(r"[*_`]", "", text)
+    text = re.sub(r"[^\x20-\x7E→—–·/|+.,:;()\-]+", " ", text)
+    text = re.sub(r"\s+", " ", text).strip(" :-–—•*")
+    if len(text) > 96:
+        # Prefer cutting cleanly at first sentence or semicolon/dash boundary
+        for sep in (". ", "; ", " — "):
+            pos = text.find(sep)
+            if 24 <= pos <= 94:
+                return text[:pos].strip(" ,;:-")
+        # Check for trailing opening parenthesis only if enough meaningful text precedes it
+        paren_pos = text.find(" (", 55)
+        if 55 <= paren_pos <= 94:
+            return text[:paren_pos].strip(" ,;:-")
+        if "," in text[:94]:
+            cut = text[:94].rsplit(",", 1)[0].strip(" ,;:-")
+            if len(cut) >= 35:
+                return cut
+        text = text[:92].rsplit(" ", 1)[0].rstrip(" ,;:-")
+        if text.count("(") > text.count(")"):
+            text = text.rsplit("(", 1)[0].strip(" ,;:-")
+    return text.rstrip(".")
+
+
+def extract_key_features(readme: str, clean_blobs: list[str]) -> list[str]:
+    """Extract 2-3 concise, verified key features from repository README and structure."""
+    features: list[str] = []
+    seen: set[str] = set()
+
+    def add_feature(candidate: str) -> None:
+        cleaned = _clean_feature_text(candidate)
+        if len(cleaned) < 12:
+            return
+        key = cleaned.lower()
+        if key not in seen:
+            seen.add(key)
+            features.append(cleaned)
+
+    lines = readme.splitlines()
+    in_feature_section = False
+    section_lines: list[str] = []
+
+    for line in lines:
+        stripped = line.strip()
+        h2 = re.match(r"^##\s+(.+)$", stripped)
+        if h2:
+            heading = h2.group(1).lower()
+            if any(k in heading for k in ("feature", "architecture", "highlight", "capability", "capabilities")):
+                in_feature_section = True
+                continue
+            elif in_feature_section:
+                break
+        if in_feature_section:
+            section_lines.append(stripped)
+
+    # Parse bullets, numbered lists, ### subheadings, and markdown table rows
+    skip_h3_block = False
+    for idx_line, line in enumerate(section_lines):
+        if len(features) >= 3:
+            break
+        if not line or line.startswith(("```", "---", "<!--")):
+            continue
+        # Subheading like "### 2. Classification Ensemble (Soft Voting)"
+        h3 = re.match(r"^###\s+(?:\d+\.\s*)?(.+)$", line)
+        if h3:
+            title = h3.group(1)
+            if "dataset" in title.lower():
+                skip_h3_block = True
+                continue
+            skip_h3_block = False
+            # Peek ahead: if next non-empty line is a markdown table, skip section label and extract table rows
+            next_nonempty = next((s for s in section_lines[idx_line + 1 :] if s), "")
+            if next_nonempty.startswith("|") or "request" in title.lower():
+                continue
+            if next_nonempty and not next_nonempty.startswith(("#", "-", "*", "|", "```")):
+                add_feature(f"{title}: {next_nonempty}")
+            else:
+                add_feature(title)
+            continue
+        if skip_h3_block:
+            continue
+        # Markdown table row: "| **Title** | Description |"
+        if line.startswith("|") and line.endswith("|"):
+            cells = [c.strip() for c in line.strip("|").split("|")]
+            if len(cells) >= 2 and not all(set(c) <= set("-: ") for c in cells):
+                header_words = {"feature", "module", "step", "service", "component", "hyperparameter"}
+                if cells[0].lower().strip("* ") not in header_words:
+                    col0 = _clean_feature_text(cells[0])
+                    col1 = _clean_feature_text(cells[1])
+                    if col0 and col1:
+                        add_feature(f"{col0}: {col1}")
+            continue
+        # Bullet or numbered item (only when not already using numbered ### architecture headings)
+        if not any(re.match(r"^###\s+\d+\.", s) for s in section_lines):
+            bullet = re.match(r"^(?:[-*]|\d+\.)\s+(.+)$", line)
+            if bullet:
+                add_feature(bullet.group(1))
+
+    # Fallback grounded strictly in verified README/artifact evidence (for notebooks/pipelines)
+    if len(features) < 2:
+        blobs_lower = [b.lower() for b in clean_blobs]
+        if any(b.endswith(".ipynb") for b in blobs_lower):
+            add_feature("End-to-end documented notebook pipeline with reproducible steps")
+        if any(b.endswith((".pth", ".pt", ".h5")) for b in blobs_lower):
+            add_feature("Saved trained model checkpoints for reproducible inference")
+        if any("confusion_matrix" in b or "training_curves" in b for b in blobs_lower):
+            add_feature("Visual evaluation plots including training curves and confusion matrix")
+        if any("test_" in b or "/tests/" in f"/{b}" for b in blobs_lower):
+            add_feature("Automated test suite verifying core application logic")
+        if any("dockerfile" in b for b in blobs_lower):
+            add_feature("Containerized deployment configuration with Dockerfile")
+
+    return features[:3]
 
 
 def select_featured_projects(projects: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -896,7 +1038,7 @@ def infer_domain_label(proj: dict[str, Any]) -> str:
 
 
 def render_featured_projects_markdown(featured: list[dict[str, Any]]) -> str:
-    """Render featured projects as a clean, GitHub-compatible 2-column HTML grid."""
+    """Render featured projects as a clean, light-themed 2-column GitHub card grid."""
     if not featured:
         return (
             "> _No qualifying featured projects discovered yet. "
@@ -907,11 +1049,13 @@ def render_featured_projects_markdown(featured: list[dict[str, Any]]) -> str:
     for idx in range(0, len(featured), 2):
         pair = featured[idx : idx + 2]
         lines.append("  <tr>")
+        td_attr = 'colspan="2" valign="top"' if len(pair) == 1 else 'width="50%" valign="top"'
         for proj in pair:
             title = format_display_title(proj["name"])
             domain = infer_domain_label(proj)
             url = proj["html_url"]
             summary = proj["summary"]
+            key_features = proj.get("key_features") or []
             tech_items = proj.get("tech_stack") or ([proj["primary_language"]] if proj.get("primary_language") else [])
             tech_pills = " ".join(f"<code>{t}</code>" for t in tech_items[:5])
             demo_link = (
@@ -920,19 +1064,25 @@ def render_featured_projects_markdown(featured: list[dict[str, Any]]) -> str:
                 else ""
             )
 
-            lines.extend(
+            card_lines = [
+                f"    <td {td_attr}>",
+                f'      <strong><a href="{url}">{title}</a></strong><br/>',
+                f"      <sub>{domain}</sub><br/><br/>",
+                f"      {summary}<br/><br/>",
+            ]
+            if key_features:
+                card_lines.append("      <strong>Key Features:</strong><br/>")
+                for feat in key_features[:3]:
+                    card_lines.append(f"      • {feat}<br/>")
+                card_lines.append("      <br/>")
+            card_lines.extend(
                 [
-                    '    <td width="50%" valign="top">',
-                    f'      <strong><a href="{url}">{title}</a></strong><br/>',
-                    f'      <sub><b>{domain}</b></sub><br/><br/>',
-                    f"      {summary}<br/><br/>",
                     f"      {tech_pills}<br/><br/>",
-                    f'      <a href="{url}">Repository ↗</a>{demo_link}',
+                    f'      <a href="{url}">View Repository ↗</a>{demo_link}',
                     "    </td>",
                 ]
             )
-        if len(pair) == 1:
-            lines.append('    <td width="50%" valign="top"></td>')
+            lines.extend(card_lines)
         lines.append("  </tr>")
     lines.append("</table>")
     return "\n".join(lines)
