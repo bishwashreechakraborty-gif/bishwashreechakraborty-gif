@@ -2,7 +2,6 @@
 
 <img src="./assets/banner.png" width="100%" alt="Bishwashree Chakraborty Banner" />
 
-<p><strong>Bishwashree Chakraborty</strong> · Computer Science Engineering Student · AI/ML &amp; Computer Vision</p>
 <p>Building practical AI, Computer Vision, and full-stack software solutions with clean engineering and measurable results.</p>
 
 </div>
