@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "username": "bishwashreechakraborty-gif",
-  "last_synced_at": "2026-12-18T07:42:04Z",
+  "last_synced_at": "2026-12-19T07:29:41Z",
   "featured_repositories": [
     "PathPilot-AI",
-    "MRI-Brain-Tumor-Detection",
     "portfolio-website",
+    "MRI-Brain-Tumor-Detection",
     "AI-Invisible-Cloak",
     "Food-Detection",
     "StudentAdmissionPortal-JAVA",
@@ -77,7 +77,7 @@
       "metadata_signature": "5072e858c21dc9ad",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": true
     },
     "bank-management-application": {
@@ -135,7 +135,7 @@
       "metadata_signature": "c21b0f1bf0d60669",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": false
     },
     "bishwashreechakraborty-gif": {
@@ -148,7 +148,7 @@
       "key_features": [],
       "primary_language": "Python",
       "languages": {
-        "Python": 58536
+        "Python": 66665
       },
       "topics": [],
       "tech_stack": [
@@ -158,7 +158,7 @@
       "is_archived": false,
       "is_empty": true,
       "is_profile_repo": true,
-      "size_kb": 43,
+      "size_kb": 455,
       "stargazers_count": 0,
       "forks_count": 0,
       "source_file_count": 0,
@@ -180,12 +180,12 @@
       },
       "created_at": "2026-04-06T11:13:55Z",
       "updated_at": "2026-12-18T07:06:37Z",
-      "pushed_at": "2026-12-18T07:17:08Z",
+      "pushed_at": "2026-12-18T07:56:57Z",
       "default_branch": "main",
-      "metadata_signature": "18bd9fd0564087de",
+      "metadata_signature": "151b2d577716494e",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": false
     },
     "devops-lab": {
@@ -243,7 +243,7 @@
       "metadata_signature": "8da821d7363d4dba",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": false
     },
     "Digit_recognition_from_scratch": {
@@ -304,7 +304,7 @@
       "metadata_signature": "9202f492d9008ffc",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": true
     },
     "flask-demo-pipeline": {
@@ -357,7 +357,7 @@
       "metadata_signature": "76143a7aebf6b323",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": false
     },
     "Food-Detection": {
@@ -415,7 +415,7 @@
       "metadata_signature": "5e8b995280acdc88",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": true
     },
     "github-readme-stats": {
@@ -466,7 +466,7 @@
       "metadata_signature": "1851acb319113974",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": false
     },
     "library-management-system-CPP": {
@@ -527,7 +527,7 @@
       "metadata_signature": "371f8fdbc6bc3ea3",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": false
     },
     "MRI-Brain-Tumor-Detection": {
@@ -591,7 +591,7 @@
       "metadata_signature": "5acf1d7970687a7a",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": true
     },
     "PathPilot-AI": {
@@ -658,7 +658,7 @@
       "metadata_signature": "c1ed41ef922cfec5",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": true
     },
     "PhishGuard-AI": {
@@ -673,7 +673,7 @@
       ],
       "primary_language": "Python",
       "languages": {
-        "Python": 57285,
+        "Python": 103393,
         "HTML": 22728,
         "CSS": 10774,
         "JavaScript": 8395
@@ -693,11 +693,11 @@
       "is_archived": false,
       "is_empty": false,
       "is_profile_repo": false,
-      "size_kb": 122,
+      "size_kb": 184,
       "stargazers_count": 0,
       "forks_count": 0,
-      "source_file_count": 31,
-      "total_clean_file_count": 51,
+      "source_file_count": 36,
+      "total_clean_file_count": 62,
       "has_tests": true,
       "has_readme": true,
       "unfinished_signals": [
@@ -719,12 +719,12 @@
       },
       "created_at": "2026-12-17T07:01:49Z",
       "updated_at": "2026-12-17T07:03:59Z",
-      "pushed_at": "2026-12-18T06:26:54Z",
+      "pushed_at": "2026-12-19T07:13:55Z",
       "default_branch": "main",
-      "metadata_signature": "866de18aacc19548",
+      "metadata_signature": "cce8a906002e6633",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": false
     },
     "portfolio-website": {
@@ -733,19 +733,19 @@
       "html_url": "https://github.com/bishwashreechakraborty-gif/portfolio-website",
       "homepage": "https://portfolio-website-tau-ten-95.vercel.app",
       "description": "A responsive personal portfolio website showcasing my skills, projects, and contact details using HTML and CSS.",
-      "summary": "A premium, cinematic personal portfolio website built with React, Vite, Tailwind CSS (v4), and Framer Motion.",
+      "summary": "Personal developer portfolio website built with React, Vite, and Tailwind CSS.",
       "key_features": [
-        "Cinematic Hero Section: Floating cutout profile image, pulsating badges, and glowing animations",
-        "Smooth Animations: Powered by framer-motion for scroll reveals and interactive hover states",
-        "Dynamic Wave Transitions: Seamless SVG wave borders separating sections"
+        "Responsive single-page layout covering Hero, About, Tech Stack, Featured Project",
+        "Automatic synchronization of public GitHub repositories in the Recent Innovations section",
+        "Scroll and hover animations powered by Framer Motion"
       ],
       "primary_language": "JavaScript",
       "languages": {
-        "JavaScript": 47040,
+        "JavaScript": 170150,
         "Python": 10769,
         "TeX": 8420,
-        "CSS": 3759,
-        "HTML": 607
+        "CSS": 5456,
+        "HTML": 1012
       },
       "topics": [
         "css",
@@ -764,6 +764,7 @@
         "Vite",
         "Tailwind CSS",
         "Framer Motion",
+        "GitHub Actions",
         "Python",
         "CSS3",
         "HTML5"
@@ -772,32 +773,32 @@
       "is_archived": false,
       "is_empty": false,
       "is_profile_repo": false,
-      "size_kb": 480,
+      "size_kb": 603,
       "stargazers_count": 0,
       "forks_count": 0,
-      "source_file_count": 24,
-      "total_clean_file_count": 41,
-      "has_tests": false,
+      "source_file_count": 32,
+      "total_clean_file_count": 55,
+      "has_tests": true,
       "has_readme": true,
       "unfinished_signals": [],
       "maturity_status": "complete",
       "scores": {
-        "technical_complexity": 20.8,
+        "technical_complexity": 25.0,
         "originality": 14.5,
         "practical_usefulness": 14.5,
-        "implementation_completeness": 16.0,
-        "documentation_quality": 14.0,
+        "implementation_completeness": 20.0,
+        "documentation_quality": 12.0,
         "career_relevance": 6.5,
-        "total_score": 86.3
+        "total_score": 92.5
       },
       "created_at": "2026-04-06T11:22:28Z",
       "updated_at": "2026-08-29T18:37:12Z",
-      "pushed_at": "2026-08-29T18:37:01Z",
+      "pushed_at": "2026-12-19T03:22:11Z",
       "default_branch": "main",
-      "metadata_signature": "1a1982fc23cf3689",
+      "metadata_signature": "f26ab305e8ba88be",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": true
     },
     "python-learning-journey": {
@@ -871,7 +872,7 @@
       "metadata_signature": "77487c211369ec54",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": false
     },
     "simple-calculator-js": {
@@ -936,7 +937,7 @@
       "metadata_signature": "ee5204bfc606fa0c",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": false
     },
     "snake_game-CPP": {
@@ -996,7 +997,7 @@
       "metadata_signature": "14933dc8244fd3ca",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": false
     },
     "student-form-validation": {
@@ -1063,7 +1064,7 @@
       "metadata_signature": "891f99060391e0dd",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": false
     },
     "Student-Management-System-CPP": {
@@ -1124,7 +1125,7 @@
       "metadata_signature": "c150cece809a5c59",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": false
     },
     "student-registration-form": {
@@ -1185,7 +1186,7 @@
       "metadata_signature": "b524912fc345f0bd",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": false
     },
     "StudentAdmissionPortal-JAVA": {
@@ -1245,7 +1246,7 @@
       "metadata_signature": "17d189f4d24d4c95",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": true
     },
     "tic-tac-toe-CPP": {
@@ -1306,7 +1307,7 @@
       "metadata_signature": "ae22408537ed617c",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": false
     },
     "todo-list-app": {
@@ -1370,7 +1371,7 @@
       "metadata_signature": "fe454382b43098af",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-18T07:40:55Z",
+      "last_seen_at": "2026-12-19T07:29:38Z",
       "featured": false
     }
   }

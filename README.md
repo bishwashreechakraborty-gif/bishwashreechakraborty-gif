@@ -62,6 +62,20 @@ I am a **B.Tech Computer Science & Engineering** student at **Barak Valley Engin
       <a href="https://github.com/bishwashreechakraborty-gif/PathPilot-AI">View Repository ↗</a> &nbsp;·&nbsp; <a href="https://pathpilot-ai-app.onrender.com/">Live Demo ↗</a>
     </td>
     <td width="50%" valign="top">
+      <strong><a href="https://github.com/bishwashreechakraborty-gif/portfolio-website">Developer Portfolio Platform</a></strong><br/>
+      <sub>Frontend · UI Engineering</sub><br/><br/>
+      Personal developer portfolio website built with React, Vite, and Tailwind CSS.<br/><br/>
+      <strong>Key Features:</strong><br/>
+      • Responsive single-page layout covering Hero, About, Tech Stack, Featured Project<br/>
+      • Automatic synchronization of public GitHub repositories in the Recent Innovations section<br/>
+      • Scroll and hover animations powered by Framer Motion<br/>
+      <br/>
+      <code>JavaScript</code> <code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Framer Motion</code><br/><br/>
+      <a href="https://github.com/bishwashreechakraborty-gif/portfolio-website">View Repository ↗</a> &nbsp;·&nbsp; <a href="https://portfolio-website-tau-ten-95.vercel.app">Live Demo ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <strong><a href="https://github.com/bishwashreechakraborty-gif/MRI-Brain-Tumor-Detection">MRI Brain Tumor Detection & XAI</a></strong><br/>
       <sub>Medical AI · Computer Vision</sub><br/><br/>
       AI powered Brain Tumor Detection and Segmentation using Deep Learning.<br/><br/>
@@ -72,20 +86,6 @@ I am a **B.Tech Computer Science & Engineering** student at **Barak Valley Engin
       <br/>
       <code>Jupyter</code> <code>Flask</code> <code>PyTorch</code> <code>Albumentations</code> <code>Grad-CAM (XAI)</code><br/><br/>
       <a href="https://github.com/bishwashreechakraborty-gif/MRI-Brain-Tumor-Detection">View Repository ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/bishwashreechakraborty-gif/portfolio-website">Developer Portfolio Platform</a></strong><br/>
-      <sub>Frontend · UI Engineering</sub><br/><br/>
-      A premium, cinematic personal portfolio website built with React, Vite, Tailwind CSS (v4), and Framer Motion.<br/><br/>
-      <strong>Key Features:</strong><br/>
-      • Cinematic Hero Section: Floating cutout profile image, pulsating badges, and glowing animations<br/>
-      • Smooth Animations: Powered by framer-motion for scroll reveals and interactive hover states<br/>
-      • Dynamic Wave Transitions: Seamless SVG wave borders separating sections<br/>
-      <br/>
-      <code>JavaScript</code> <code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Framer Motion</code><br/><br/>
-      <a href="https://github.com/bishwashreechakraborty-gif/portfolio-website">View Repository ↗</a> &nbsp;·&nbsp; <a href="https://portfolio-website-tau-ten-95.vercel.app">Live Demo ↗</a>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/bishwashreechakraborty-gif/AI-Invisible-Cloak">AI Invisible Cloak</a></strong><br/>
