@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "username": "bishwashreechakraborty-gif",
-  "last_synced_at": "2026-12-25T08:38:04Z",
+  "last_synced_at": "2026-12-26T08:13:01Z",
   "featured_repositories": [
     "PathPilot-AI",
     "portfolio-website",
@@ -77,7 +77,7 @@
       "metadata_signature": "5072e858c21dc9ad",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": true
     },
     "bank-management-application": {
@@ -135,7 +135,7 @@
       "metadata_signature": "c21b0f1bf0d60669",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": false
     },
     "bishwashreechakraborty-gif": {
@@ -158,7 +158,7 @@
       "is_archived": false,
       "is_empty": true,
       "is_profile_repo": true,
-      "size_kb": 461,
+      "size_kb": 462,
       "stargazers_count": 0,
       "forks_count": 0,
       "source_file_count": 0,
@@ -180,12 +180,12 @@
       },
       "created_at": "2026-04-06T11:13:55Z",
       "updated_at": "2026-12-18T07:06:37Z",
-      "pushed_at": "2026-12-24T08:20:56Z",
+      "pushed_at": "2026-12-25T08:38:05Z",
       "default_branch": "main",
-      "metadata_signature": "389dc19b5f0215e9",
+      "metadata_signature": "e3320f00d8848b3f",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": false
     },
     "devops-lab": {
@@ -243,7 +243,7 @@
       "metadata_signature": "8da821d7363d4dba",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": false
     },
     "Digit_recognition_from_scratch": {
@@ -304,7 +304,7 @@
       "metadata_signature": "9202f492d9008ffc",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": true
     },
     "flask-demo-pipeline": {
@@ -357,7 +357,7 @@
       "metadata_signature": "76143a7aebf6b323",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": false
     },
     "Food-Detection": {
@@ -415,7 +415,7 @@
       "metadata_signature": "5e8b995280acdc88",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": true
     },
     "github-readme-stats": {
@@ -466,7 +466,7 @@
       "metadata_signature": "1851acb319113974",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": false
     },
     "library-management-system-CPP": {
@@ -527,7 +527,7 @@
       "metadata_signature": "371f8fdbc6bc3ea3",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": false
     },
     "MRI-Brain-Tumor-Detection": {
@@ -591,7 +591,7 @@
       "metadata_signature": "5acf1d7970687a7a",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": true
     },
     "PathPilot-AI": {
@@ -658,7 +658,7 @@
       "metadata_signature": "c1ed41ef922cfec5",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": true
     },
     "PhishGuard-AI": {
@@ -728,7 +728,7 @@
       "metadata_signature": "6cb4528e4c4c233a",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": false
     },
     "portfolio-website": {
@@ -777,7 +777,7 @@
       "is_archived": false,
       "is_empty": false,
       "is_profile_repo": false,
-      "size_kb": 631,
+      "size_kb": 636,
       "stargazers_count": 0,
       "forks_count": 0,
       "source_file_count": 32,
@@ -797,12 +797,12 @@
       },
       "created_at": "2026-04-06T11:22:28Z",
       "updated_at": "2026-08-29T18:37:12Z",
-      "pushed_at": "2026-12-25T04:00:43Z",
+      "pushed_at": "2026-12-26T03:59:32Z",
       "default_branch": "main",
-      "metadata_signature": "84d9c95bbeb8c46b",
+      "metadata_signature": "a687f5f621d45c53",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": true
     },
     "python-learning-journey": {
@@ -876,7 +876,7 @@
       "metadata_signature": "77487c211369ec54",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": false
     },
     "simple-calculator-js": {
@@ -941,7 +941,7 @@
       "metadata_signature": "ee5204bfc606fa0c",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": false
     },
     "snake_game-CPP": {
@@ -1001,7 +1001,7 @@
       "metadata_signature": "14933dc8244fd3ca",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": false
     },
     "student-form-validation": {
@@ -1068,7 +1068,7 @@
       "metadata_signature": "891f99060391e0dd",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": false
     },
     "Student-Management-System-CPP": {
@@ -1129,7 +1129,7 @@
       "metadata_signature": "c150cece809a5c59",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": false
     },
     "student-registration-form": {
@@ -1190,7 +1190,7 @@
       "metadata_signature": "b524912fc345f0bd",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": false
     },
     "StudentAdmissionPortal-JAVA": {
@@ -1250,7 +1250,7 @@
       "metadata_signature": "17d189f4d24d4c95",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": true
     },
     "tic-tac-toe-CPP": {
@@ -1311,7 +1311,7 @@
       "metadata_signature": "ae22408537ed617c",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": false
     },
     "todo-list-app": {
@@ -1375,7 +1375,7 @@
       "metadata_signature": "fe454382b43098af",
       "status": "active",
       "first_seen_at": "2026-12-18T06:56:40Z",
-      "last_seen_at": "2026-12-25T08:38:01Z",
+      "last_seen_at": "2026-12-26T08:12:58Z",
       "featured": false
     }
   }
